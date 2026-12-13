@@ -1,0 +1,32 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+# Local/private configuration
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultCrypto.ini
+Config/DefaultEncryption.ini
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+# Original design documents and Blender sources remain local
+/*.docx
+/*.blend
+/*.blend[0-9]
+# OS files
+Thumbs.db
+.DS_Store
